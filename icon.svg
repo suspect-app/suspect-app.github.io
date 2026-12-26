@@ -1,14 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-<defs><linearGradient id="bg" x2="0" y2="1"><stop offset="0" stop-color="#4a0c23"/><stop offset="1" stop-color="#c22f3b"/></linearGradient>
-<radialGradient id="glow" cx=".5" cy=".42" r=".5"><stop offset="0" stop-color="#ffe6d2"/><stop offset="1" stop-color="#ffcfae"/></radialGradient></defs>
-<rect width="1024" height="1024" fill="url(#bg)"/>
-<circle cx="512" cy="440" r="300" fill="url(#glow)"/>
-<path fill="#22050f" d="M232 1024Q252 800 420 760L452 712H572L604 760Q772 800 792 1024z"/>
-<path fill="#fbe9dc" d="M452 762L512 836L572 762L548 1024H476z"/>
-<path fill="#ff4a3d" d="M494 812H530L548 1024H476z"/>
-<path fill="#3b0b1b" d="M372 430H652V560Q642 690 512 700Q382 690 372 560z"/>
-<path fill="#22050f" d="M232 438Q512 340 792 438Q764 500 512 492Q260 500 232 438z"/>
-<path fill="#22050f" d="M362 412Q356 214 446 222Q512 262 578 222Q668 214 662 412Q512 366 362 412z"/>
-<path fill="#ff4a3d" d="M362 356Q512 316 662 356V412Q512 366 362 412z"/>
-<path fill="#ffd8bd" d="M432 548h58v16h-58zM534 548h58v16h-58z"/>
+<defs><pattern id="d" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V40M0 0H40" stroke="#c9a45f" stroke-opacity=".16" stroke-width="3"/></pattern></defs>
+<rect width="1024" height="1024" fill="#0d0d0f"/>
+<rect width="1024" height="1024" fill="url(#d)"/>
+<g transform="translate(512 512) rotate(-8)">
+<rect x="-250" y="-340" width="500" height="680" rx="44" fill="#141215" stroke="#3d1c19" stroke-width="4"/>
+<rect x="-222" y="-312" width="444" height="624" rx="26" fill="none" stroke="#7a2e27" stroke-width="5"/>
+<g transform="translate(-216 -216) scale(9)" fill="none" stroke="#d2443a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M13.5 27.5c0-8.5 2.2-13.6 5.4-14.6 1.9 1.2 3.3 1.8 5.1 1.8s3.2-.6 5.1-1.8c3.2 1 5.4 6.1 5.4 14.6"/><path d="M13.8 23.2h20.4" stroke-width="3.2"/><path d="M4.5 28.6c5.2 3 12 4.4 19.5 4.4s14.3-1.4 19.5-4.4c-3.6-1.5-9-2.1-14.6-2.1H19.1c-5.6 0-11 .6-14.6 2.1z"/>
+</g></g>
 </svg>
