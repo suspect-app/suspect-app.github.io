@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Join a Suspect room</title>
+<meta property="og:title" content="Join my Suspect room"><meta property="og:description" content="Mafia party game: open the link, join the room and see your secret role.">
+<style>body{margin:0;background:#35091a;color:#fbe9dc;font:17px/1.5 -apple-system,system-ui,sans-serif;text-align:center}
+main{max-width:420px;margin:auto;padding:40px 20px;display:grid;gap:18px}img{width:110px;height:110px;border-radius:24px;margin:auto}
+h1{font:900 34px/1.1 Georgia,serif;margin:0}.code{font:900 46px/1 Georgia,serif;letter-spacing:.1em;background:#22050f;border-radius:16px;padding:16px}
+a.b{display:block;background:#ff4a3d;color:#2a0713;font-weight:700;text-decoration:none;border-radius:14px;padding:16px}a.s{background:#fbe9dc}p{margin:0;color:#d9aeb0}</style></head>
+<body><main><img src="../icon.svg" alt=""><h1 id="t">Join the room</h1><div class="code" id="c">——</div>
+<a class="b" id="open" href="suspect://">Open in Suspect</a><a class="b s" id="store" href="https://apps.apple.com/app/id0">Get Suspect on the App Store</a>
+<p id="h">Don't have the app? Install it, open it and type the code above.</p></main>
+<script>
+var $=function(i){return document.getElementById(i)};var m=/([A-Za-z0-9]{6})/.exec(location.hash||location.search),c=m?m[1].toUpperCase():'';
+var T={az:['Otağa qoşul','Suspect-də aç','App Store-dan yüklə','Tətbiq yoxdursa, yüklə, aç və yuxarıdakı kodu yaz.'],ru:['Войти в комнату','Открыть в Suspect','Скачать в App Store','Нет приложения? Установи, открой и введи код выше.'],tr:['Odaya katıl',"Suspect'te aç","App Store'dan indir",'Uygulama yoksa indir, aç ve yukarıdaki kodu yaz.']}[(navigator.language||'').slice(0,2)];
+if(T){$('t').textContent=T[0];$('open').textContent=T[1];$('store').textContent=T[2];$('h').textContent=T[3]}
+if(c){$('c').textContent=c.slice(0,3)+' '+c.slice(3);$('open').href='suspect://join/'+c;setTimeout(function(){location.href='suspect://join/'+c},300)}
+</script></body></html>
